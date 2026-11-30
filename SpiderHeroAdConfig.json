@@ -34,7 +34,7 @@
     "isAdsEnabled": true,
     "useTestAds": false,
     "allowTimerAd": true,
-    "timerAdIntervalSeconds": 30.0,
+    "timerAdIntervalSeconds": 60.0,
     "allowInterstitials": true,
     "allowInterstitial2": true,
     "allowInterstitial3": false,
