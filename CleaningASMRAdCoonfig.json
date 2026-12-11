@@ -1,6 +1,4 @@
 {
-  "_comment_positions": "AdPosition mappings: 0=Top, 1=Bottom, 2=TopLeft, 3=TopRight, 4=BottomLeft, 5=BottomRight, 6=Center",
-  "_comment_native_size": "NativeTemplateSize mappings: 0=Small, 1=Medium",
     "isAdsEnabled": true,
     "useTestAds": false,
     "allowTimerAd": false,
@@ -8,7 +6,7 @@
     "allowInterstitials": true,
     "allowInterstitial2": false,
     "allowInterstitial3": false,
-    "interstitialCooldownSeconds": 10,
+    "interstitialCooldownSeconds": 10.0,
     "allowRewarded": true,
     "allowRewardedInterstitials": false,
     "allowAppOpen": true,
@@ -19,7 +17,7 @@
     "bottomBannerPosition": 1,
     "useAdaptiveForTopBanner": false,
     "useAdaptiveForBottomBanner": true,
-    "allowMrecAds": false,
+    "allowMrecAds": true,
     "mrecAdPosition": 0,
     "mediatedIds": {
         "androidAppOpen": "ca-app-pub-1803506470200817/2431766685",
@@ -38,7 +36,24 @@
         "iosRewarded": "",
         "androidRewardedInterstitial": "",
         "iosRewardedInterstitial": "",
-        "androidMREC": "ca-app-pub-1803506470200817/1118685010",
+        "androidMREC": "a-app-pub-1803506470200817/1118685010",
         "iosMREC": ""
-    }
+    },
+    "mediation": 0,
+    "placements": {
+        "missionComplete": true,
+        "everyThirdStep": true,
+        "everySecondStep": true,
+        "otherStep": true,
+        "pauseHome": true,
+        "completionHome": true,
+        "timedBreak": true
+    },
+    "max": {
+        "bannerRefreshSeconds": 30,
+        "mrecRefreshSeconds": 30
+    },
+    "admobTopBannerAutoRefresh": true,
+    "admobBottomBannerAutoRefresh": true,
+    "admobMrecAutoRefresh": true
 }
