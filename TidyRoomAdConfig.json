@@ -76,7 +76,7 @@
     "allowBanners": true,
     "showTopBanner": true,
     "showBottomBanner": false,
-    "topBannerPosition": 3,
+    "topBannerPosition": 0,
     "bottomBannerPosition": 1,
     "useAdaptiveForTopBanner": true,
     "useAdaptiveForBottomBanner": false,
