@@ -12,7 +12,7 @@
 "allowRewarded": true,
 "allowRewardedInterstitials": false,
 "allowAppOpen": true,
-"allowBanners": false,
+"allowBanners": true,
 "showTopBanner": true,
 "showBottomBanner": false,
 "topBannerPosition": 0,
